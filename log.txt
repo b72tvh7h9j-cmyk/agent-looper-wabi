@@ -1,0 +1,23 @@
+[2026-12-01T23:53:52.044440+00:00] ==================================================
+[2026-12-01T23:53:52.044528+00:00] Agent Looper Wabi démarré - tâche : Faire passer test_acceptance.py (fonction add correcte)
+[2026-12-01T23:53:52.044560+00:00] Critère d'acceptation : /home/user/.sabi/tools/releases/76cb87573e12af51d1324dff954b63dedb3e669e891a808bf047d53fa4059476/env/bin/python3 test_acceptance.py
+[2026-12-01T23:53:52.044583+00:00] Max essais : 3
+[2026-12-01T23:53:52.044600+00:00] 
+Essai 1/3
+[2026-12-01T23:53:52.074974+00:00] Résultat test : ECHEC
+[2026-12-01T23:53:52.075047+00:00] Sortie test (tronquée 500 car.) : Traceback (most recent call last):
+  File "/home/user/workspace/agent-looper-wabi/test_acceptance.py", line 10, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/workspace/agent-looper-wabi/test_acceptance.py", line 6, in main
+    assert result == 5, f"add(2,3) = {result}, attendu 5"
+           ^^^^^^^^^^^
+AssertionError: add(2,3) = -1, attendu 5
+[2026-12-01T23:53:52.075062+00:00] Test échoué. On corrige puis on relance...
+[2026-12-01T23:53:52.075073+00:00] --- Tentative de correction #1 ---
+[2026-12-01T23:53:52.075171+00:00] Correction appliquée : réécriture de task.py avec def add(a,b)
+[2026-12-01T23:53:52.575336+00:00] 
+Essai 2/3
+[2026-12-01T23:53:52.594641+00:00] Résultat test : OK
+[2026-12-01T23:53:52.594744+00:00] Sortie test (tronquée 500 car.) : test_acceptance: OK add(2,3)=5
+[2026-12-01T23:53:52.594761+00:00] SUCCES à l'essai 2. Arrêt de la boucle.
